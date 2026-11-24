@@ -16,7 +16,7 @@ namespace RestauranteApp.Formularios
         public FrmFacturacion()
         {
             InitializeComponent();
-            Load += FrmFacturacion_Load;
+            Estilo.Aplicar(this, "Facturación"); Load += FrmFacturacion_Load;
             cmbMetodo.SelectedIndexChanged += cmbMetodo_SelectedIndexChanged;
             txtRecibido.TextChanged += txtRecibido_TextChanged;
             btnCobrar.Click += btnCobrar_Click;

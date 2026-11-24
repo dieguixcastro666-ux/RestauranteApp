@@ -5,6 +5,7 @@
         public FrmPrincipal()
         {
             InitializeComponent();
+            Estilo.Aplicar(this, "Sistema de Restaurante", true);
             btnPedidos.Click += btnPedidos_Click;
             btnCobro.Click += btnCobro_Click;
             btnMesas.Click += btnMesas_Click;

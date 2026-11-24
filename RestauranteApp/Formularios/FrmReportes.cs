@@ -10,6 +10,7 @@ namespace RestauranteApp.Formularios
         public FrmReportes()
         {
             InitializeComponent();
+            Estilo.Aplicar(this, "Reportes");
             Load += FrmReportes_Load;
             btnVentas.Click += btnVentas_Click;
             btnMasVendidos.Click += btnMasVendidos_Click;

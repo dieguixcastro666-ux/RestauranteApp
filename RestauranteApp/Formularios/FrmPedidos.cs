@@ -16,6 +16,7 @@ namespace RestauranteApp.Formularios
         public FrmPedidos()
         {
             InitializeComponent();
+            Estilo.Aplicar(this, "Pedidos");
             Load += FrmPedidos_Load;
             btnAgregar.Click += btnAgregar_Click;
             btnQuitar.Click += btnQuitar_Click;

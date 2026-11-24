@@ -11,6 +11,7 @@ namespace RestauranteApp.Formularios
         public FrmMesas()
         {
             InitializeComponent();
+            Estilo.Aplicar(this, "Mesas");
             Load += FrmMesas_Load;
             btnAgregar.Click += btnAgregar_Click;
             btnLiberar.Click += btnLiberar_Click;

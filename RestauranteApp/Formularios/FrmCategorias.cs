@@ -12,6 +12,7 @@ namespace RestauranteApp.Formularios
         public FrmCategorias()
         {
             InitializeComponent();
+            Estilo.Aplicar(this, "Categorías");
 
             // Conectamos los eventos de los controles con sus métodos
             Load += FrmCategorias_Load;
